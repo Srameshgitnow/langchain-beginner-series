@@ -1,0 +1,57 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="55%" stop-color="#16213e"/>
+      <stop offset="100%" stop-color="#0f3460"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1C7ED6"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- decorative pipe / chain graphic -->
+  <g opacity="0.55" font-family="Helvetica, Arial, sans-serif">
+    <rect x="110" y="430" width="150" height="60" rx="10" fill="none" stroke="#3fa9f5" stroke-width="3"/>
+    <text x="185" y="467" font-size="20" fill="#3fa9f5" text-anchor="middle">Prompt</text>
+    <line x1="260" y1="460" x2="330" y2="460" stroke="#7FB3E8" stroke-width="3"/>
+    <text x="295" y="450" font-size="26" fill="#7FB3E8" text-anchor="middle">|</text>
+
+    <rect x="330" y="430" width="150" height="60" rx="10" fill="none" stroke="#3fa9f5" stroke-width="3"/>
+    <text x="405" y="467" font-size="20" fill="#3fa9f5" text-anchor="middle">Model</text>
+    <line x1="480" y1="460" x2="550" y2="460" stroke="#7FB3E8" stroke-width="3"/>
+    <text x="515" y="450" font-size="26" fill="#7FB3E8" text-anchor="middle">|</text>
+
+    <rect x="550" y="430" width="150" height="60" rx="10" fill="none" stroke="#22C55E" stroke-width="3"/>
+    <text x="625" y="467" font-size="20" fill="#22C55E" text-anchor="middle">Parser</text>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="90" y="150" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#7FB3E8" letter-spacing="4">
+    PYTHON &#183; BEGINNER SERIES
+  </text>
+
+  <!-- main title -->
+  <text x="90" y="240" font-family="Helvetica, Arial, sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF">
+    LangChain
+  </text>
+  <text x="90" y="320" font-family="Helvetica, Arial, sans-serif" font-size="42" font-weight="bold" fill="url(#accent)">
+    Prompts, Models &amp; LCEL Chains
+  </text>
+
+  <!-- subtitle -->
+  <text x="90" y="380" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#C9D6E3">
+    Part 2: Chaining Steps Together with the Pipe Operator
+  </text>
+
+  <!-- footer -->
+  <text x="90" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#7FB3E8">
+    Article 2 of 6
+  </text>
+  <text x="1010" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#7FB3E8" text-anchor="end">
+    #Python #LangChain #AI
+  </text>
+</svg>

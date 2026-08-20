@@ -1,0 +1,52 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="55%" stop-color="#16213e"/>
+      <stop offset="100%" stop-color="#0f3460"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1C7ED6"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- decorative node/chain graphic -->
+  <g opacity="0.5">
+    <line x1="120" y1="500" x2="300" y2="440" stroke="#3fa9f5" stroke-width="3"/>
+    <line x1="300" y1="440" x2="470" y2="500" stroke="#3fa9f5" stroke-width="3"/>
+    <line x1="470" y1="500" x2="640" y2="440" stroke="#22C55E" stroke-width="3"/>
+    <circle cx="120" cy="500" r="10" fill="#3fa9f5"/>
+    <circle cx="300" cy="440" r="10" fill="#3fa9f5"/>
+    <circle cx="470" cy="500" r="10" fill="#3fa9f5"/>
+    <circle cx="640" cy="440" r="10" fill="#22C55E"/>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="90" y="150" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#7FB3E8" letter-spacing="4">
+    PYTHON &#183; BEGINNER SERIES
+  </text>
+
+  <!-- main title -->
+  <text x="90" y="240" font-family="Helvetica, Arial, sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF">
+    LangChain
+  </text>
+  <text x="90" y="320" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="bold" fill="url(#accent)">
+    for Absolute Beginners
+  </text>
+
+  <!-- subtitle -->
+  <text x="90" y="380" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#C9D6E3">
+    Part 1: What Is LangChain &amp; Your First AI-Powered Script
+  </text>
+
+  <!-- footer -->
+  <text x="90" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#7FB3E8">
+    Article 1 of 6
+  </text>
+  <text x="1010" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#7FB3E8" text-anchor="end">
+    #Python #LangChain #AI
+  </text>
+</svg>
