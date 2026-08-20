@@ -1,6 +1,6 @@
 # LangChain for Absolute Beginners
 
-A 6-part hands-on tutorial series for learning LangChain from scratch — from your first chat model call to a production-shaped agent with memory, RAG, guardrails, and full observability.
+A 6-part hands-on tutorial series for learning LangChain from scratch - from your first chat model call to a production-shaped agent with memory, RAG, guardrails, and full observability.
 
 ## Series Contents
 
@@ -9,7 +9,7 @@ A 6-part hands-on tutorial series for learning LangChain from scratch — from y
 | [1](part1-what-is-langchain.md) | What Is LangChain & Your First AI-Powered Script | What LangChain is, setup, `init_chat_model`, first mini-agent |
 | [2](part2-prompts-models-lcel.md) | Prompts, Models & LCEL Chains | `PromptTemplate`, `ChatPromptTemplate`, the `\|` pipe operator, multi-step chains, streaming |
 | [3](part3-tools-and-agents.md) | Tools & Building Your First Real Agent | `@tool` decorator, `create_agent`, the agent reasoning loop, Pydantic tool schemas |
-| [4](part4-rag.md) | RAG — Teaching Your Agent to Read Documents | Document loading/splitting, embeddings, `InMemoryVectorStore`, retrieval as a tool |
+| [4](part4-rag.md) | RAG - Teaching Your Agent to Read Documents | Document loading/splitting, embeddings, `InMemoryVectorStore`, retrieval as a tool |
 | [5](part5-memory-middleware.md) | Memory & Middleware | `InMemorySaver`, `thread_id` conversation memory, `@before_model`, `HumanInTheLoopMiddleware` |
 | [6](part6-langsmith.md) | Debugging & Observing Agents with LangSmith | Enabling tracing, reading a trace tree, tagging/filtering runs, evaluations |
 
