@@ -1,6 +1,6 @@
 ![Cover: LangChain RAG - Part 4](assets/part4-cover.svg)
 
-# LangChain for Absolute Beginners — Part 4: RAG — Teaching Your Agent to Read Documents
+# LangChain for Absolute Beginners - Part 4: RAG - Teaching Your Agent to Read Documents
 
 Every model has a knowledge cutoff, and none of them have ever seen your company's internal wiki, your PDFs, or last week's meeting notes. **Retrieval-Augmented Generation (RAG)** solves this by fetching relevant chunks of *your* documents at question time and feeding them into the model's context before it answers.
 
@@ -8,12 +8,12 @@ By the end of this article, your agent from Part 3 will be able to answer questi
 
 ## Recap: The Series So Far
 
-1. Part 1 — What LangChain is & your first script
-2. Part 2 — Prompts, models, and LCEL chains
-3. Part 3 — Tools and your first agent
-4. **Part 4 (this article)** — RAG: reading your own documents
-5. Part 5 — Memory and middleware
-6. Part 6 — Debugging and observing agents with LangSmith
+1. Part 1 - What LangChain is & your first script
+2. Part 2 - Prompts, models, and LCEL chains
+3. Part 3 - Tools and your first agent
+4. **Part 4 (this article)** - RAG: reading your own documents
+5. Part 5 - Memory and middleware
+6. Part 6 - Debugging and observing agents with LangSmith
 
 ## The RAG Pipeline, Conceptually
 
@@ -22,7 +22,7 @@ RAG has two phases:
 1. **Indexing (done once, offline):** Load your documents → split them into small chunks → convert each chunk into a numeric vector ("embedding") → store those vectors in a vector store.
 2. **Retrieval (done on every question):** Convert the user's question into a vector the same way → find the stored chunks whose vectors are most similar → hand those chunks to the model as extra context.
 
-The model never "reads your whole document." It only ever sees the handful of chunks that were judged most relevant to the specific question — which is exactly why chunking and retrieval quality matter so much.
+The model never "reads your whole document." It only ever sees the handful of chunks that were judged most relevant to the specific question - which is exactly why chunking and retrieval quality matter so much.
 
 ## Step 1: Install What You Need
 
@@ -32,7 +32,7 @@ pip install langchain langchain-openai langchain-text-splitters langchain-commun
 
 ## Step 2: Load and Split a Document
 
-Let's index a plain text file. (The same pattern works for PDFs, web pages, and more — only the loader class changes.)
+Let's index a plain text file. (The same pattern works for PDFs, web pages, and more - only the loader class changes.)
 
 ```python
 from langchain_community.document_loaders import TextLoader
@@ -66,9 +66,9 @@ vectorstore = InMemoryVectorStore.from_documents(
 retriever = vectorstore.as_retriever(search_kwargs={"k": 3})
 ```
 
-`InMemoryVectorStore` is perfect for learning and small projects — no separate database to run. For production apps with thousands of documents, you'd swap this one line for something like Chroma, Pinecone, or FAISS; the rest of your pipeline doesn't change, which is the same "swap the component, keep the interface" pattern we saw with chat models in Part 1.
+`InMemoryVectorStore` is perfect for learning and small projects - no separate database to run. For production apps with thousands of documents, you'd swap this one line for something like Chroma, Pinecone, or FAISS; the rest of your pipeline doesn't change, which is the same "swap the component, keep the interface" pattern we saw with chat models in Part 1.
 
-`search_kwargs={"k": 3}` tells the retriever to return the 3 most relevant chunks per question — a starting point worth tuning for your own data.
+`search_kwargs={"k": 3}` tells the retriever to return the 3 most relevant chunks per question - a starting point worth tuning for your own data.
 
 ## Step 4: Turn Retrieval Into a Tool
 
@@ -109,7 +109,7 @@ response = agent.invoke(
 print(response["messages"][-1].content)
 ```
 
-Notice the instruction *"if the docs don't contain the answer, say so honestly instead of guessing"* in the system prompt. This is one of the most important lines you'll write in any RAG app — without it, models will often confidently invent a plausible-sounding answer instead of admitting the retrieved chunks didn't cover the question.
+Notice the instruction *"if the docs don't contain the answer, say so honestly instead of guessing"* in the system prompt. This is one of the most important lines you'll write in any RAG app - without it, models will often confidently invent a plausible-sounding answer instead of admitting the retrieved chunks didn't cover the question.
 
 ## A Quick Sanity Check
 
@@ -122,7 +122,7 @@ for i, doc in enumerate(results, 1):
     print(doc.page_content[:200], "...\n")
 ```
 
-If the printed chunks don't actually contain refund information, the problem is in your indexing (chunk size, overlap, or embedding choice) — not in the model. This is the single most common debugging step for RAG apps, and it's worth doing before you touch the prompt.
+If the printed chunks don't actually contain refund information, the problem is in your indexing (chunk size, overlap, or embedding choice) - not in the model. This is the single most common debugging step for RAG apps, and it's worth doing before you touch the prompt.
 
 ## What's Next
 

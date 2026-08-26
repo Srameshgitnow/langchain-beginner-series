@@ -23,18 +23,18 @@
 
 ---
 
-If you've searched **"LangChain tutorial for beginners"**, **"how to build an AI agent with LangChain"**, or **"LangChain RAG tutorial python"** — this repo is written for exactly that starting point. Six short, code-first articles, each one buildable in under 20 minutes, that take you from your first chat model call to a real agent with tools, memory, retrieval-augmented generation (RAG), safety guardrails, and full observability via LangSmith.
+If you've searched **"LangChain tutorial for beginners"**, **"how to build an AI agent with LangChain"**, or **"LangChain RAG tutorial python"** - this repo is written for exactly that starting point. Six short, code-first articles, each one buildable in under 20 minutes, that take you from your first chat model call to a real agent with tools, memory, retrieval-augmented generation (RAG), safety guardrails, and full observability via LangSmith.
 
 No prior AI/ML framework experience required. Basic Python is enough.
 
 ## ⭐ Why This Series
 
-- **Code-first, not theory-first** — every article ships working, copy-pasteable Python
-- **Built on the current LangChain API** — uses `create_agent`, LCEL, and LangGraph-backed agents, not deprecated patterns you'll find in older tutorials
-- **Progressive** — each part builds directly on the last, ending in a genuinely production-shaped agent
-- **Covers the full stack** — chains, agents, tools, RAG, memory, middleware/guardrails, and tracing/debugging — most beginner tutorials stop at "hello world" and skip the last three entirely
+- **Code-first, not theory-first** - every article ships working, copy-pasteable Python
+- **Built on the current LangChain API** - uses `create_agent`, LCEL, and LangGraph-backed agents, not deprecated patterns you'll find in older tutorials
+- **Progressive** - each part builds directly on the last, ending in a genuinely production-shaped agent
+- **Covers the full stack** - chains, agents, tools, RAG, memory, middleware/guardrails, and tracing/debugging - most beginner tutorials stop at "hello world" and skip the last three entirely
 
-If this helped you, **please consider starring the repo** ⭐ — it helps other beginners find it, and takes two seconds.
+If this helped you, **please consider starring the repo** ⭐ - it helps other beginners find it, and takes two seconds.
 
 ## 📚 Series Contents
 
@@ -43,7 +43,7 @@ If this helped you, **please consider starring the repo** ⭐ — it helps other
 | [1](part1-what-is-langchain.md) | What Is LangChain & Your First AI-Powered Script | What LangChain is, setup, `init_chat_model`, first mini-agent |
 | [2](part2-prompts-models-lcel.md) | Prompts, Models & LCEL Chains | `PromptTemplate`, `ChatPromptTemplate`, the pipe operator, multi-step chains, streaming |
 | [3](part3-tools-and-agents.md) | Tools & Building Your First Real Agent | `@tool` decorator, `create_agent`, the agent reasoning loop, Pydantic tool schemas |
-| [4](part4-rag.md) | RAG — Teaching Your Agent to Read Documents | Document loading/splitting, embeddings, `InMemoryVectorStore`, retrieval as a tool |
+| [4](part4-rag.md) | RAG - Teaching Your Agent to Read Documents | Document loading/splitting, embeddings, `InMemoryVectorStore`, retrieval as a tool |
 | [5](part5-memory-middleware.md) | Memory & Middleware | `InMemorySaver`, `thread_id` conversation memory, `@before_model`, `HumanInTheLoopMiddleware` |
 | [6](part6-langsmith.md) | Debugging & Observing Agents with LangSmith | Enabling tracing, reading a trace tree, tagging/filtering runs, evaluations |
 
@@ -55,7 +55,7 @@ By the end of Part 6, you'll understand how to build an agent that:
 - Answers questions grounded in your own documents instead of hallucinating (Part 4)
 - Remembers earlier turns in a conversation (Part 5)
 - Pauses for human approval before sensitive actions like sending an email (Part 5)
-- Is fully traceable — every model call and tool call visible end-to-end (Part 6)
+- Is fully traceable - every model call and tool call visible end-to-end (Part 6)
 
 ## 🚀 Quickstart
 
@@ -73,7 +73,7 @@ Add your API key to a `.env` file in the project root:
 OPENAI_API_KEY=your-key-here
 ```
 
-Then open [Part 1](part1-what-is-langchain.md) and follow along in order — each article is self-contained but assumes the previous ones.
+Then open [Part 1](part1-what-is-langchain.md) and follow along in order - each article is self-contained but assumes the previous ones.
 
 ## 🗺️ Prerequisites
 
@@ -83,29 +83,29 @@ Then open [Part 1](part1-what-is-langchain.md) and follow along in order — eac
 ## ❓ FAQ
 
 **Is this series free?**
-Yes, entirely — no paywall, no email signup required.
+Yes, entirely - no paywall, no email signup required.
 
 **Does this cover LangGraph?**
 Not directly, but `create_agent` (used throughout this series) is built on LangGraph under the hood, so you're already using it. A dedicated LangGraph deep-dive may be added as a follow-up series.
 
 **Is the code up to date?**
-Yes — this series uses the current `create_agent`-based LangChain API, not the older `AgentExecutor`/`initialize_agent` patterns you'll see in a lot of 2023-2024 tutorials.
+Yes - this series uses the current `create_agent`-based LangChain API, not the older `AgentExecutor`/`initialize_agent` patterns you'll see in a lot of 2023-2024 tutorials.
 
-**I found an error or an outdated code snippet — what do I do?**
-Please open an issue or a pull request — see [Contributing](#-contributing) below.
+**I found an error or an outdated code snippet - what do I do?**
+Please open an issue or a pull request - see [Contributing](#-contributing) below.
 
 ## 🤝 Contributing
 
-Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines — typo fixes, clarifications, and updates for new LangChain releases are all appreciated.
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines - typo fixes, clarifications, and updates for new LangChain releases are all appreciated.
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE) — free to use, fork, and adapt for your own learning or teaching.
+Released under the [MIT License](LICENSE) - free to use, fork, and adapt for your own learning or teaching.
 
 ## 🙋 About
 
-Written by [Ramesh](https://github.com/Srameshgitnow) — full-stack developer, 20 years in IT, currently building AI-powered developer tooling. Part of a broader beginner-friendly tutorial series that also covers [Python](https://github.com/srameshgitnow/python-for-beginners) and TypeScript.
+Written by [Ramesh](https://github.com/Srameshgitnow) - full-stack developer, 20 years in IT, currently building AI-powered developer tooling. Part of a broader beginner-friendly tutorial series that also covers [Python](https://github.com/srameshgitnow/python-for-beginners) and TypeScript.
 
 ---
 
-<p align="center">If this series helped you, a ⭐ star goes a long way — thank you!</p>
+<p align="center">If this series helped you, a ⭐ star goes a long way - thank you!</p>
