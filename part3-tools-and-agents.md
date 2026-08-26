@@ -1,19 +1,19 @@
-![Cover: LangChain Tools & Your First Agent – Part 3](assets/part3-cover.svg)
+![Cover: LangChain Tools & Your First Agent - Part 3](assets/part3-cover.svg)
 
-# LangChain for Absolute Beginners - Part 3: Tools & Building Your First Real Agent
+# LangChain for Absolute Beginners — Part 3: Tools & Building Your First Real Agent
 
-In Part 2, we built **chains** - fixed pipelines where the steps are always the same: prompt, then model, then parser. Chains are predictable, but they can't do anything a human didn't explicitly script in advance.
+In Part 2, we built **chains** — fixed pipelines where the steps are always the same: prompt, then model, then parser. Chains are predictable, but they can't do anything a human didn't explicitly script in advance.
 
 **Agents** flip that around. Instead of a fixed path, you hand the model a set of tools and let *it* decide, at run time, which ones to call, in what order, and when it's done. That's what we're building today.
 
 ## Recap: The Series So Far
 
-1. Part 1 - What LangChain is & your first script
-2. Part 2 - Prompts, models, and LCEL chains
-3. **Part 3 (this article)** - Tools and your first agent
-4. Part 4 - RAG: teaching your agent to read documents
-5. Part 5 - Memory and middleware
-6. Part 6 - Debugging and observing agents with LangSmith
+1. Part 1 — What LangChain is & your first script
+2. Part 2 — Prompts, models, and LCEL chains
+3. **Part 3 (this article)** — Tools and your first agent
+4. Part 4 — RAG: teaching your agent to read documents
+5. Part 5 — Memory and middleware
+6. Part 6 — Debugging and observing agents with LangSmith
 
 ## What Is a Tool?
 
@@ -35,9 +35,9 @@ def get_weather(city: str) -> str:
     return fake_data.get(city.lower(), "No data for that city.")
 ```
 
-That's it - `get_weather` is now a tool. Two things matter enormously here:
+That's it — `get_weather` is now a tool. Two things matter enormously here:
 
-- **The docstring is not a comment - the model reads it** to decide whether this tool is relevant to the user's question. A vague docstring means the model may never call your tool, or call it at the wrong time.
+- **The docstring is not a comment — the model reads it** to decide whether this tool is relevant to the user's question. A vague docstring means the model may never call your tool, or call it at the wrong time.
 - **Type hints define the tool's schema.** `city: str` tells LangChain (and the model) that this tool expects a single string argument named `city`.
 
 ## Building Your First Agent
@@ -82,7 +82,7 @@ Run this, and the agent will:
 3. Call `add_numbers(45, 78)`
 4. Combine both tool results into one coherent final answer
 
-You never wrote an if/else to decide "call the weather tool" vs "call the math tool" - the model figured that out from the docstrings and the user's question.
+You never wrote an if/else to decide "call the weather tool" vs "call the math tool" — the model figured that out from the docstrings and the user's question.
 
 ## Peeking Inside the Agent's Reasoning
 
@@ -128,12 +128,12 @@ This isn't necessary for simple tools, but it becomes valuable once your tools h
 
 ## A Word on Safety
 
-Agents that call tools autonomously are powerful - and that's exactly why you should think about what each tool is *allowed* to do before wiring it up. A tool that deletes files, sends emails, or hits a paid API should never be handed to an agent without limits. In Part 5, we'll cover **middleware**, LangChain's mechanism for adding guardrails like human approval steps and rate limits around tool calls.
+Agents that call tools autonomously are powerful — and that's exactly why you should think about what each tool is *allowed* to do before wiring it up. A tool that deletes files, sends emails, or hits a paid API should never be handed to an agent without limits. In Part 5, we'll cover **middleware**, LangChain's mechanism for adding guardrails like human approval steps and rate limits around tool calls.
 
 ## What's Next
 
-You've now built a real agent that reasons about which tool to use - the core skill behind everything from customer support bots to coding assistants. In Part 4, we'll connect an agent to your own documents using **RAG (Retrieval-Augmented Generation)**, so it can answer questions grounded in content it was never trained on.
+You've now built a real agent that reasons about which tool to use — the core skill behind everything from customer support bots to coding assistants. In Part 4, we'll connect an agent to your own documents using **RAG (Retrieval-Augmented Generation)**, so it can answer questions grounded in content it was never trained on.
 
 ---
 
-*This is Part 3 of a 6-part LangChain beginner series.*
+*This is Part 3 of a 6-part LangChain beginner series. Catch up on Part 1 and Part 2 if you missed them.*
