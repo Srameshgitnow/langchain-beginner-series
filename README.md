@@ -104,7 +104,7 @@ Released under the [MIT License](LICENSE) - free to use, fork, and adapt for you
 
 ## 🙋 About
 
-Written by [Ramesh](https://github.com/Srameshgitnow) - full-stack developer, 20 years in IT, currently building AI-powered developer tooling. Part of a broader beginner-friendly tutorial series that also covers [Python](https://github.com/srameshgitnow/python-for-beginners) and TypeScript.
+Written by [Ramesh](https://github.com/Srameshgitnow) - full-stack developer, 18+ years in IT, currently building AI-powered developer tooling. Part of a broader beginner-friendly tutorial series that also covers [Python](https://github.com/srameshgitnow/python-for-beginners) and TypeScript.
 
 ---
 
